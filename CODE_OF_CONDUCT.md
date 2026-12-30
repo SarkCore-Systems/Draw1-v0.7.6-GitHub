@@ -16,4 +16,5 @@ Harassment, threats, discrimination, unwanted sexual attention, deliberate intim
 
 ## Reporting
 
-Report conduct concerns privately through GitHub’s private reporting channel once enabled for the repository. Until then, use the repository owner’s contact method published with the repository. Reports should be reviewed confidentially and fairly. The owner should communicate any decisions and avoid handling a report where there is a direct conflict of interest.
+Report conduct concerns privately through GitHub’s private reporting channel once enabled for the repository. Until then, use the repository owner’s contact method published with the repository. Reports should be reviewed confidentially and fairly. 
+The owner should communicate any decisions and avoid handling a report where there is a direct conflict of interest.

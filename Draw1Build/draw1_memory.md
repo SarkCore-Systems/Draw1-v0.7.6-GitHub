@@ -10,8 +10,6 @@ Append a dated entry after completed implementations, verified corrections, appr
 - Development version: Draw1 v0.7.0 per VERSION; working folder says v0.8.0
 - Status: Documentation audit implemented; build not verified; legal transition proposed, not approved
 - Change ID: OSS-TRANSITION-AUDIT-001
-- Developer: OpenAI Codex (Bob), AI-assisted inspection and drafting
-- Human requester/reviewer: Karl; acceptance not yet recorded
 - Implemented: Transition report, licence comparison and non-binding GPLv3 recommendation, macOS build guide, draft contribution/governance/provenance files, About the Author draft
 - Files/modules: docs/OPEN-SOURCE-TRANSITION-REPORT-v0.7.0.md; docs/MACOS-BUILD.md; root community documents; docs/open-source-transition; Draw1Build/draw1_memory.md
 - Why: Record rights, dependencies, governance, version and platform build findings before a public transition
@@ -35,7 +33,7 @@ Append a dated entry after completed implementations, verified corrections, appr
 - Time zone: Pacific/Auckland
 - Development version: Draw1 v0.7.0
 - Change ID: OSS-NORESALE-PACK-001
-- Developer: OpenAI Codex (Bob), AI-assisted source-pack preparation
+- AI-assisted source-pack preparation, OpenAI Codex (Bob)
 - Human author and rights holder: Karl J. Fox, who confirms he is the author and person behind SarkCore Systems and authorizes the no-resale model
 - Implemented: Separate Windows/macOS community source pack; custom free-use, no-resale licence; artist-output exception; GitHub-ready documents and contribution terms; Mac build guide; first-party source notice updates
 - Why: Let people use, build, modify, share, and contribute to Draw1 free of charge while prohibiting paid Draw1 software distribution; allow artists to sell their own artwork
@@ -55,7 +53,7 @@ Append a dated entry after completed implementations, verified corrections, appr
 - Time zone: Pacific/Auckland (NZDT)
 - Development version: Draw1 v0.7.0
 - Change ID: OSS-SOURCE-SHARING-002
-- Developer: OpenAI Codex (Bob), AI-assisted licence/document update
+- AI-assisted licence/document update, OpenAI Codex (Bob)
 - Human author and rights holder: Karl J. Fox; authorized the no-resale licence and source-sharing requirement
 - Implemented: Updated the Draw1 Free Community and No-Resale Licence to require complete corresponding source for every compiled shared version, including original Draw1 source and modifications, at no charge; updated README and transition report
 - Why: Ensure people receiving a compiled build can study, modify, build, and contribute using its exact source
@@ -73,7 +71,7 @@ Append a dated entry after completed implementations, verified corrections, appr
 - Time zone: Pacific/Auckland (NZDT, UTC+13)
 - Development version: Draw1 v0.7.0
 - Change ID: V070-TOOLBAR-REDESIGN-001
-- Developer: OpenAI Codex (Bob), AI-assisted implementation
+-  AI-assisted implementation, OpenAI Codex (Bob)
 - Human requester/reviewer: Karl authorized the redesign; review of this implementation is pending
 - Status: Toolbar layout and Triangle tool implemented, Release build verified, and automated tests passed; keyboard/mouse remapping remains outstanding
 - Implemented: Replaced BETA with `ver. 0.7.0`; arranged six groups in the requested order; added five strong dividers; placed Fit between Minimise and Full; labelled Mirror Z while preserving top/bottom behaviour; added red Undo/Redo/Eraser/Fill accents, green Save icon, and an outline Triangle tool with Shift equilateral constraint. Added a separate Windows test candidate and screenshots.
@@ -95,7 +93,7 @@ Append a dated entry after completed implementations, verified corrections, appr
 - Time zone: Pacific/Auckland (NZDT, UTC+13)
 - Development version: Draw1 v0.7.0
 - Change ID: V070-ABOUT-ATTRIBUTION-CLEANUP-001
-- Developer: OpenAI Codex (Bob), AI-assisted correction
+- AI-assisted correction, OpenAI Codex (Bob)
 - Human requester/reviewer: Karl requested removal; correction verified in the About UI
 - Status: Implemented, Release build verified, and targeted UI test passed
 - Implemented: Removed the unrelated sentence about Sketchbook/Autodesk from the About footer. Kept the Qt LGPL and third-party notices.
@@ -116,7 +114,7 @@ Append a dated entry after completed implementations, verified corrections, appr
 - Time zone: Pacific/Auckland (NZDT, UTC+13)
 - Development version: Draw1 v0.7.0
 - Change ID: V070-PANEL-MAGNET-PUCK-001
-- Developer: OpenAI Codex (Bob), AI-assisted implementation
+- AI-assisted implementation, OpenAI Codex (Bob)
 - Human requester/reviewer: Karl requested magnetic navigation panels and visible pucks; review pending
 - Status: Implemented, Windows Release build verified, and automated tests passed
 - Implemented: Added opt-in sibling edge snapping to Brush, Colour and Layers panels, using an 8 logical pixel gap, 20 pixel snap threshold, and 24 pixel minimum perpendicular overlap. Added explicit puck-cluster stacking above navigation panels and below the adjustable-grid preview and global overlay.
@@ -138,7 +136,7 @@ Append a dated entry after completed implementations, verified corrections, appr
 - Development version: Draw1 v0.7.0
 - Change ID: V070-DUAL-MONITOR-PANELS-001
 - Implemented by: OpenAI Codex (Bob)
-- Human requester and reviewer: Karl J. Fox requested the placement. Acceptance is pending.
+- Human requester and reviewer: Karl requested the placement. Acceptance is pending.
 - Status: Implemented. Windows Release build verified. Automated tests passed. Test candidate packaged.
 - Why: Dual Monitor placed the panel row at the far left of the left display, away from the drawing window on the right display.
 - Implemented: In Dual Monitor, Brushes, Colour and Layers line up at the right edge of the left display, using a 12 logical pixel margin. If the drawing window changes displays, the detached panels follow to the other display. Resetting the panel layout exits the active mode.
