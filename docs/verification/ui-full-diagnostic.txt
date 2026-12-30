@@ -1,0 +1,145 @@
+********* Start testing of UiTest *********
+Config: Using QtTest library 6.12.0, Qt 6.12.0 (x86_64-little_endian-llp64 shared (dynamic) release build; by MSVC 2022), windows 10
+PASS   : UiTest::initTestCase()
+PASS   : UiTest::foldingColourPanelDoesNotMoveLayers()
+PASS   : UiTest::fixedColoursRemainReachableInSmallWindow()
+PASS   : UiTest::fixedColourSwatchesSetColourAndPreserveRecent()
+PASS   : UiTest::detachedBrushResetConfirmationFitsPanel()
+PASS   : UiTest::liveGridPanelFitsAndMovesInSmallWindow()
+PASS   : UiTest::liveGridOpensWithAllControlsAndUpdatesSpacing()
+PASS   : UiTest::adjustableGridPreviewRejectsChangedDocument()
+PASS   : UiTest::adjustableGridPreviewHandleAndCancel()
+PASS   : UiTest::adjustableGridWorkerAppliesAndUndoes()
+PASS   : UiTest::plainGridDialogDrawsLinesWithoutFillingCells()
+PASS   : UiTest::checkerSelectionDialogWorks()
+PASS   : UiTest::checkerSelectionWorkerIsUndoable()
+PASS   : UiTest::gridPatchCancellationPreservesLayer()
+PASS   : UiTest::gridPatchSelectedAreaSavesAndReopens()
+PASS   : UiTest::gridPatchDialogPaintsAndUndoes()
+PASS   : UiTest::gridPatchWorkerAppliesAndUndoes()
+PASS   : UiTest::greyscaleWorkerCommitsUndoAndRejectsStaleEdits()
+PASS   : UiTest::greyscaleBlankLayerDoesNotCreateUndo()
+PASS   : UiTest::greyscaleMenuActionIsAvailable()
+PASS   : UiTest::openRasterExportIsAsynchronousAndPreservesArtwork()
+PASS   : UiTest::cancelledOpenRasterExportKeepsExistingDestination()
+PASS   : UiTest::exportFormatMatchesExtensionAndPreservesUnsupportedFiles()
+PASS   : UiTest::startsWithAFittedBlankCanvas()
+PASS   : UiTest::rulersToggleAndTrackCanvasRotation()
+PASS   : UiTest::adjustableRulerConstrainsNearbyBrushStrokes()
+PASS   : UiTest::meshControlsShowAndCancel()
+PASS   : UiTest::openRasterLoadsInBackgroundAndCanBeUndone()
+PASS   : UiTest::failedOpenRasterKeepsTheCurrentDocument()
+PASS   : UiTest::mouseDrawsAndToolbarUndoes()
+PASS   : UiTest::symmetryButtonMirrors()
+PASS   : UiTest::panelsBlockTheCanvas()
+PASS   : UiTest::fillAndLayers()
+PASS   : UiTest::brushPuckChangesSize()
+PASS   : UiTest::markingMenuPicksByDirection()
+PASS   : UiTest::typingAColourDoesNotTriggerShortcuts()
+PASS   : UiTest::wheelZoomsAtPointer()
+PASS   : UiTest::touchGestures()
+SKIP   : UiTest::stylusPressureReachesTheBrush() Qt private platform headers are not installed; stylus simulation skipped
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(1025) : failure location
+PASS   : UiTest::keyboardShortcuts()
+PASS   : UiTest::importAndSelectionShortcutsAreDistinct()
+PASS   : UiTest::selectionControlsHaveOneClearAction()
+PASS   : UiTest::layerPanelControls()
+PASS   : UiTest::layerVisibilityControlsShowHideAllAndColourEachEye()
+FAIL!  : UiTest::newPictureDialog() Compared values are not the same
+   Actual   (m_session->document()->size()): QSize(640x480)
+   Expected (QSize(1200, 1080))            : QSize(1200x1080)
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(1194) : failure location
+FAIL!  : UiTest::colourWheelDrag() 'm_session->saturation() > 0.9 && m_session->value() > 0.9' returned FALSE. (s=0.230762 v=0.101961)
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(1212) : failure location
+PASS   : UiTest::filesAndSessionRestore()
+FAIL!  : UiTest::panelsCanBeMovedFoldedAndClosed() Compared values are not the same
+   Actual   (layers->position())         : QPointF(1112,545)
+   Expected (start + QPointF(-420, -150)): QPointF(692,395)
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(1369) : failure location
+QWARN  : UiTest::panelsCanLeaveTheWindow() Mouse event at 1371, 429 occurs outside target window (1360x860).
+QWARN  : UiTest::panelsCanLeaveTheWindow() Mouse event at 1399, 404 occurs outside target window (1360x860).
+QWARN  : UiTest::panelsCanLeaveTheWindow() Mouse event at 1427, 378 occurs outside target window (1360x860).
+QWARN  : UiTest::panelsCanLeaveTheWindow() Mouse event at 1454, 352 occurs outside target window (1360x860).
+QWARN  : UiTest::panelsCanLeaveTheWindow() Mouse event at 1482, 326 occurs outside target window (1360x860).
+QWARN  : UiTest::panelsCanLeaveTheWindow() Mouse event at 1510, 300 occurs outside target window (1360x860).
+FAIL!  : UiTest::panelsCanLeaveTheWindow() 'layers->property("tearing").toBool()' returned FALSE. ()
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(1453) : failure location
+FAIL!  : UiTest::pictureIsShownSmoothly() 'sharp[2] > 0.9' returned FALSE. (pixels not square in sharp mode: 0)
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(1612) : failure location
+FAIL!  : UiTest::brushTipAndFeel() Compared values are not the same
+   Actual   (m_session->brushName())  : "Ink Pen"
+   Expected (QStringLiteral("Pencil")): "Pencil"
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(1649) : failure location
+FAIL!  : UiTest::cloneBrushIsInLibrary() 'settings->isVisible()' returned FALSE. ()
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(1795) : failure location
+FAIL!  : UiTest::betaMarkAndClock() 'betaBadge->isVisible()' returned FALSE. ()
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(1820) : failure location
+FAIL!  : UiTest::workspaceChoices() 'bar->height() > 4 * bar->width()' returned FALSE. ()
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(1865) : failure location
+FAIL!  : UiTest::resetsAreRedAndAsk() 'bar->property("dragging").toBool()' returned FALSE. (toolbar grip did not enter drag state)
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(1929) : failure location
+FAIL!  : UiTest::brushLibraryAndPanel() 'item(QStringLiteral("librarySets")) && item(QStringLiteral("librarySets"))->isVisible()' returned FALSE. ()
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(1982) : failure location
+FAIL!  : UiTest::redrawsOncePerFrame() 'doc->compositeCount() > before' returned FALSE. ()
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(2100) : failure location
+FAIL!  : UiTest::predictiveStrokeOnCanvas() Compared values are not the same
+   Actual   (m_session->predictive()): 0
+   Expected (2)                      : 2
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(2118) : failure location
+FAIL!  : UiTest::radialCentrePin() 'pin && pin->isVisible()' returned FALSE. ()
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(2164) : failure location
+FAIL!  : UiTest::screenColourPicker() '(cover = windowNamed((QString(QtPrivate::qMakeStringPrivate(u"" "screenPickWindow_0"))))) && cover->isVisible()' returned FALSE. ()
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(2213) : failure location
+FAIL!  : UiTest::radialSymmetryAndGuides() Compared values are not the same
+   Actual   (m_session->radial()): 0
+   Expected (6)                  : 6
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(2251) : failure location
+FAIL!  : UiTest::clippingAndMaskInThePanel() 'm_session->activeLayerClipped()' returned FALSE. ()
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(2334) : failure location
+FAIL!  : UiTest::galleryAndPdf() 'item(QStringLiteral("galleryGrid")) && item(QStringLiteral("galleryGrid"))->isVisible()' returned FALSE. ()
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(2389) : failure location
+FAIL!  : UiTest::panelsCanBeStretched() 'std::abs(layers->height() - (h0 - 60)) <= 2' returned FALSE. (301 -> 301)
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(2437) : failure location
+PASS   : UiTest::everythingIsKeptBetweenRuns()
+FAIL!  : UiTest::fullScreenWithF11() Compared values are not the same
+   Actual   (m_window->visibility()): Windowed
+   Expected (QWindow::FullScreen)   : FullScreen
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(2558) : failure location
+FAIL!  : UiTest::framelessToolbarWindowControls() Compared values are not the same
+   Actual   (minimize->isVisible())    : 0
+   Expected (desktopWithCustomControls): 1
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(2585) : failure location
+PASS   : UiTest::unsavedClosePromptIsAvailable()
+PASS   : UiTest::unsavedClosePromptFitsCompactWindow()
+PASS   : UiTest::rejectedSaveAsKeepsDirtyPictureOpen()
+PASS   : UiTest::failedCloseSaveKeepsDirtyPictureOpen()
+FAIL!  : UiTest::settingsThemesAndAbout() 'item(QStringLiteral("settingsTab_1"))' returned FALSE. (Settings did not open)
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(2704) : failure location
+FAIL!  : UiTest::scratchDiskSettingsAcceptAndPersistTwoRoots() 'tab' returned FALSE. ()
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(2786) : failure location
+PASS   : UiTest::logoIcons()
+PASS   : UiTest::softShadowImage()
+QWARN  : UiTest::appearanceEditorAndGlass() item not found: "settingsTab_1"
+FAIL!  : UiTest::appearanceEditorAndGlass() 'target && p.x() >= 0' returned FALSE. (settingsTab_1)
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(95) : failure location
+FAIL!  : UiTest::appearanceEditorAndGlass() 'flick && target' returned FALSE. (glassToggle)
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(2811) : failure location
+QWARN  : UiTest::appearanceEditorAndGlass() item not found: "glassToggle"
+FAIL!  : UiTest::appearanceEditorAndGlass() 'target && p.x() >= 0' returned FALSE. (glassToggle)
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(95) : failure location
+FAIL!  : UiTest::appearanceEditorAndGlass() Compared values are not the same
+   Actual   (m_prefs->flag(QStringLiteral("appearance/glass"), false)): 0
+   Expected (true)                                                    : 1
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(2904) : failure location
+FAIL!  : UiTest::placeAnImageWithTheHandles() 'opacity && opacity->isVisible()' returned FALSE. ()
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(3170) : failure location
+PASS   : UiTest::takeScreenshots()
+PASS   : UiTest::dualScreenToolbarControlUsesAndLeavesDualScreenMode()
+QINFO  : UiTest::closeAfterSuccessfulSavePersistsPicture() Save close message: "Saved."
+PASS   : UiTest::closeAfterSuccessfulSavePersistsPicture()
+PASS   : UiTest::newDocumentRequiresAChoiceBeforeReplacingUnsavedArtwork()
+PASS   : UiTest::openFileCancelPreservesUnsavedArtworkAndDiscardOpensSelectedFile()
+PASS   : UiTest::newDocumentSaveCompletesBeforeReplacement()
+PASS   : UiTest::cleanupTestCase()
+Totals: 58 passed, 25 failed, 1 skipped, 0 blacklisted, 110463ms
+********* Finished testing of UiTest *********

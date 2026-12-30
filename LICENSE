@@ -1,0 +1,68 @@
+DRAW1 FREE COMMUNITY AND NO-RESALE LICENCE v1.0
+
+Copyright (c) 2025-2026 SarkCore Systems and Karl J. Fox.
+The copyright holders make Draw1 available under these terms.
+
+IMPORTANT: This is a source-available, non-commercial-distribution licence. It is not an OSI-approved Open Source licence. It permits free use, study, modification, building, and sharing, but it does not permit selling Draw1 software or modified Draw1 software.
+
+1. Definitions
+
+“Draw1 Software” means the Draw1-authored source code, compiled application, original assets, documentation, build scripts, and packaging scripts in this pack. It excludes Third-Party Components and files clearly marked as historical or superseded records. Compiled Draw1 binaries are covered.
+
+“Modified Draw1 Software” means Draw1 Software that has been changed, adapted, or combined into a version based on Draw1.
+
+“Distribute” means to provide a copy of Draw1 Software or Modified Draw1 Software to another person or make it available for download, installation, or access.
+
+“Artwork Output” means an original image, drawing, painting, or other creative work made by a person using Draw1, where that person created the artistic content of that work.
+
+“Third-Party Components” means software, fonts, images, or other materials included with or used by Draw1 that are identified as third-party material and governed by their own licences.
+
+2. Permission to use and contribute
+
+The copyright holders grant you permission, without charge, to run, study, copy, modify, build, and Distribute Draw1 Software and Modified Draw1 Software, provided you follow this licence.
+
+You may contribute changes to the project. By submitting a contribution, you grant the copyright holders a worldwide, perpetual, non-exclusive, royalty-free licence to use, reproduce, modify, prepare derivative works from, publicly display, and Distribute your contribution as part of Draw1 under this licence. You keep copyright ownership of your contribution. You confirm you have the right to make this grant.
+
+3. No charge for Draw1 Software
+
+You may not sell, rent, lease, sublicense for a fee, charge a download or access fee for, place behind a paid subscription, or otherwise require payment in exchange for Draw1 Software or Modified Draw1 Software.
+
+You may not distribute Draw1 Software or Modified Draw1 Software as part of any paid product, bundle, package, subscription, or service, regardless of how the fee is described or allocated. The exception is an Artwork Output sold by its artist under section 4. You may not charge for Draw1-specific support, maintenance, customisation, training, hosting, or access services. You may not monetise access to Draw1 through advertising or sponsorship.
+
+You may Distribute Draw1 Software and Modified Draw1 Software only without charge and under these same terms. You may not add a term that prohibits recipients from using, modifying, or further sharing it without charge.
+
+4. Artists may sell their own artwork
+
+This licence does not restrict an artist from selling, licensing, exhibiting, or otherwise earning money from an Artwork Output that the artist created using Draw1.
+
+This permission covers the Artwork Output. It does not permit selling or charging for Draw1 Software, Modified Draw1 Software, or access to Draw1.
+
+5. Notices and changes
+
+When you Distribute a compiled copy of Draw1 Software or Modified Draw1 Software, you must also provide the complete corresponding source for that exact build, including the original Draw1 source and any modifications, at no charge. Provide it with the build or through a clearly identified, no-charge download available to every recipient at the time of distribution. The source must include the files and scripts needed to study, modify, and build that version. License this source under these same terms. Include this licence and retain copyright and third-party notices. Mark changed files and builds clearly so they are not misrepresented as the unmodified Draw1 release.
+
+6. Third-party components
+
+This licence applies only to Draw1 Software owned by the copyright holders. Third-Party Components remain under their own licences, which are listed in THIRD-PARTY-NOTICES.md and their accompanying licence files. This licence does not remove or restrict rights granted by those licences.
+
+7. Names and marks
+
+This licence does not grant ownership of or general rights to use the Draw1 or SarkCore names, logos, or marks. You may use the names to identify the original project and accurately describe a modified version, but may not imply endorsement or misrepresent a modified build as an official release.
+
+8. No warranty
+
+Draw1 is provided “as is”, without warranties or conditions of any kind, to the fullest extent permitted by law. The copyright holders are not liable for claims or damages arising from use of the software, except where applicable law does not allow that exclusion.
+
+9. Termination
+
+If you breach these terms, the permissions granted to you end. They may be reinstated if the copyright holders confirm in writing that the breach has been remedied.
+
+10. Governing law
+
+These terms are governed by the laws of New Zealand. This clause does not remove any rights that cannot be limited under applicable law.
+
+This licence is a custom project licence. Obtain qualified New Zealand legal review before public release.
+
+
+
+

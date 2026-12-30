@@ -1,0 +1,46 @@
+<RCC>
+    <qresource prefix="/qml">
+        <file>qmldir</file>
+        <file>Theme.qml</file>
+        <file>Main.qml</file>
+        <file>PaperWindow.qml</file>
+        <file>Icon.qml</file>
+        <file>IconButton.qml</file>
+        <file>Panel.qml</file>
+        <file>PopupResizeGrip.qml</file>
+        <file>Shadow.qml</file>
+        <file>PlacementOverlay.qml</file>
+        <file>RulerOverlay.qml</file>
+        <file>ColorField.qml</file>
+        <file>Movable.qml</file>
+        <file>DragHandle.qml</file>
+        <file>FloatingPanel.qml</file>
+        <file>SettingsDialog.qml</file>
+        <file>AboutDialog.qml</file>
+        <file>Divider.qml</file>
+        <file>PuckLabel.qml</file>
+        <file>ResetButton.qml</file>
+        <file>DSlider.qml</file>
+        <file>Toggle.qml</file>
+        <file>TextButton.qml</file>
+        <file>TopBar.qml</file>
+        <file>BrushPalette.qml</file>
+        <file>Puck.qml</file>
+        <file>RadialMenu.qml</file>
+        <file>BrushPuck.qml</file>
+        <file>ColorPuck.qml</file>
+        <file>ColorPanel.qml</file>
+        <file>ColourLayoutEditor.qml</file>
+        <file>ColourPalettes.qml</file>
+        <file>QuickColourWheel.qml</file>
+        <file>ReferenceViewer.qml</file>
+        <file>LayerPanel.qml</file>
+        <file>NewCanvasDialog.qml</file>
+        <file>MenuPopup.qml</file>
+        <file>BrushLibrary.qml</file>
+        <file>GalleryDialog.qml</file>
+        <file alias="logo/sarkcore-logo.png">../assets/logo/sarkcore-logo.png</file>
+        <file alias="logo/sarkcore-icon.png">../assets/logo/sarkcore-icon.png</file>
+        <file alias="logo/sarkcore-emblem.png">../assets/logo/sarkcore-emblem.png</file>
+    </qresource>
+</RCC>

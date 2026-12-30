@@ -1,0 +1,31 @@
+# build output
+/build/
+/dist/
+/out/
+
+# ready-made test builds: publish these as GitHub Releases, not in the repository
+/release/
+CMakeUserPresets.json
+CMakeLists.txt.user*
+*.autosave
+
+# Visual Studio / Qt Creator / other editors
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+
+# OS noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Android signing keys must never be committed
+*.keystore
+*.jks
+
+# local Draw1 pictures made while testing
+/*.draw1

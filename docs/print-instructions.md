@@ -1,0 +1,4 @@
+# Draw1 v0.7.2 paper pictures
+Choose File → New picture. In the print paper row choose A3 or A2 and the DPI, then choose Start paper picture. The paper workspace has its own ink colour and brush width (in artwork pixels). Use the wheel to zoom around the pointer and drag with the middle button to pan.
+Save editable strokes using Save picture (.d1paper). Open a saved paper picture from the paper workspace. Choose Print… for the desktop printer dialog. Set a matching sheet and use a device that supports the requested resolution. For a print shop, choose Print PDF and print the saved file at Actual size on matching paper. Select a resolution supported by the printer driver.
+The paper workspace uses a single sheet with round ink. The layered raster editor remains available for ordinary pictures.

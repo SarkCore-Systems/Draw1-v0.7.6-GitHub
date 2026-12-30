@@ -1,0 +1,23 @@
+CPU=AMD Ryzen 5 2600 Six-Core Processor            
+RAM_GiB=31.91
+GPU_adapters=Radeon RX 570 Series
+GPU_workload=none (these three benchmarks run CPU and scratch I/O code only)
+fluid_benchmark exit=0 elapsed_s=28.801 avg_cpu_percent_of_all_logical_processors=8.3 peak_working_set_mib=102.9
+canvas=2048x2048 initial_tiles=1 final_tiles=3 tile_cell_bytes=1179648 p50_ms=2.329 p95_ms=6.272 p99_ms=6.590
+canvas=2048x2048 initial_tiles=8 final_tiles=17 tile_cell_bytes=1179648 p50_ms=19.391 p95_ms=43.500 p99_ms=45.142
+canvas=2048x2048 initial_tiles=32 final_tiles=44 tile_cell_bytes=1179648 p50_ms=78.465 p95_ms=147.846 p99_ms=151.882
+canvas=4096x4096 initial_tiles=8 final_tiles=17 tile_cell_bytes=1179648 p50_ms=18.610 p95_ms=42.440 p99_ms=45.659
+profiled_canvas=2048x2048 initial_tiles=1 p50_ms=2.360 p95_ms=6.506 p99_ms=6.807
+profiled_canvas=2048x2048 initial_tiles=8 p50_ms=20.598 p95_ms=45.818 p99_ms=47.184
+profiled_canvas=2048x2048 initial_tiles=32 p50_ms=82.922 p95_ms=157.112 p99_ms=175.468
+fluid_work_benchmark exit=0 elapsed_s=6.798 avg_cpu_percent_of_all_logical_processors=8.1 peak_working_set_mib=53.6
+canvas=1024x128 initial_tiles=1 steps_per_job=3 samples=20 p50_ms=11.153 p95_ms=35.368 max_ms=39.586
+canvas=1024x128 initial_tiles=8 steps_per_job=3 samples=20 p50_ms=98.107 p95_ms=292.754 max_ms=322.162
+stages_8_tiles_p95_ms decode=99.976 restore=5.445 step=57.553 snapshot=4.978 render=13.765 encode=109.961
+memory_canvas=1024x128 initial_tiles=1 steps_per_job=3 samples=20 p50_ms=3.929 p95_ms=9.942 max_ms=12.495
+memory_canvas=1024x128 initial_tiles=8 steps_per_job=3 samples=20 p50_ms=35.883 p95_ms=81.752 max_ms=94.238
+scratch_benchmark exit=0 elapsed_s=26.122 avg_cpu_percent_of_all_logical_processors=6 peak_working_set_mib=136.6
+root=C:/Users/bob/AppData/Local/Temp/scratch_benchmark-KuSflI samples=15 action=atomic write+SHA-256 verify+read+remove
+payload_mib=1 write_p50_ms=13.3333 write_p95_ms=66.0631 write_p50_mib_s=75.0002 read_verify_p50_ms=13.9271 read_verify_p95_ms=45.6897 read_verify_p50_mib_s=71.8025
+payload_mib=16 write_p50_ms=129.097 write_p95_ms=637.252 write_p50_mib_s=123.938 read_verify_p50_ms=123.26 read_verify_p95_ms=483.349 read_verify_p50_mib_s=129.807
+payload_mib=64 write_p50_ms=550.463 write_p95_ms=687.582 write_p50_mib_s=116.266 read_verify_p50_ms=466.824 read_verify_p95_ms=486.489 read_verify_p50_mib_s=137.097

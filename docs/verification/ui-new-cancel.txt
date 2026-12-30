@@ -1,0 +1,9 @@
+********* Start testing of UiTest *********
+Config: Using QtTest library 6.12.0, Qt 6.12.0 (x86_64-little_endian-llp64 shared (dynamic) release build; by MSVC 2022), windows 10
+PASS   : UiTest::initTestCase()
+QWARN  : UiTest::newDocumentRequiresAChoiceBeforeReplacingUnsavedArtwork() QMetaObject::invokeMethod: No such method TextButton_QMLTYPE_3::click()
+FAIL!  : UiTest::newDocumentRequiresAChoiceBeforeReplacingUnsavedArtwork() 'QMetaObject::invokeMethod(createButton, "click", Qt::DirectConnection)' returned FALSE. ()
+I:\ - Codex\Projects\Draw1-v0.8.0-P1-FluidPaint-StarterPack-Work\tests\tst_ui.cpp(3411) : failure location
+PASS   : UiTest::cleanupTestCase()
+Totals: 2 passed, 1 failed, 0 skipped, 0 blacklisted, 885ms
+********* Finished testing of UiTest *********

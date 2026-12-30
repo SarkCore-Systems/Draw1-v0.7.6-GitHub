@@ -1,0 +1,5 @@
+# Fluid brush deposit prototype
+
+12/11/2026. Extend the experimental single-profile surface with a circular colour dab. The caller supplies canvas position, radius, water amount, pigment amount, pressure, saturation cap and linear colour; the frozen profile's wetness multiplies the supplied water, while pressure scales both water and pigment. Wetness zero deposits pigment without water. A bounded copied selection applies coverage once during deposit. Saturation limits incoming water and proportionally limits pigment on wet dabs; dry pigment dabs remain possible. Reject invalid input and preserve the original surface on any error or allocation refusal.
+
+This is an engine prototype, not a user-visible brush. Stroke spacing, stylus input, symmetry, mixing different profiles, application undo, save, worker budgets and visual tuning remain required. Test zero wetness, pressure, selection, saturation, colour, invalid parameters and atomic failure. Avoid naming this a realistic pigment model.

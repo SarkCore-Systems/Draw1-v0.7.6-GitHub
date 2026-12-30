@@ -1,0 +1,62 @@
+Historical notice only. Superseded for the Draw1 v0.7.0 Community Source Pack by the Draw1 Free Community and No-Resale Licence v1.0, with rights-holder authorisation. Do not apply these former terms to this pack.
+
+SarkCore Systems Proprietary Software & Intellectual Property Licence v1.0
+
+Draw1
+Copyright (c) 2025-2026 SarkCore Systems and Karl J Fox. All Rights Reserved.
+
+NOTE: This file sets out the standard SarkCore licence terms for this project.
+If the wording differs from the master copy of the SarkCore Systems Proprietary
+Software & Intellectual Property Licence v1.0, replace this file with the
+master copy before publishing the project.
+
+1. Ownership
+   This software, including its source code, object code, designs, artwork,
+   documentation, file formats, names and all related materials (the
+   "Software"), is the proprietary property of SarkCore Systems and Karl J Fox
+   (together, the "Owners"), who hold the copyright jointly.
+
+2. No licence by publication
+   Making the Software visible, available or hosted anywhere - including in a
+   public source repository such as GitHub - does not grant any licence or
+   right. Source code that can be viewed publicly remains proprietary and All
+   Rights Reserved.
+
+3. Restrictions
+   Without the prior written permission of the Owners you may not:
+   (a) copy, reproduce or redistribute the Software, in whole or in part;
+   (b) modify it or create derivative works from it;
+   (c) use it for any commercial purpose;
+   (d) rebrand it or present it as your own; or
+   (e) incorporate it, or any part of it, into another project or product.
+
+4. Artificial intelligence and machine learning
+   The Software may not be used to train, fine-tune, evaluate or otherwise
+   develop any artificial intelligence or machine-learning system, and may not
+   be collected into any dataset for those purposes. The Owners expressly opt
+   out of all such use.
+
+5. Commercial use
+   Commercial use requires a separate written commercial licence signed by the
+   Owners.
+
+6. Trademarks
+   No licence is granted to use the names "SarkCore", "SarkCore Systems",
+   "Draw1" or any associated logos or marks.
+
+7. Third-party components
+   The Software is built with third-party components that remain under their
+   own licences. See THIRD-PARTY-NOTICES.md. Nothing in this licence limits
+   the rights those licences give you over those components.
+
+8. No warranty
+   The Software is provided "as is", without warranty of any kind, express or
+   implied. To the fullest extent permitted by law, the Owners are not liable
+   for any claim, loss or damage arising from the Software or its use.
+
+9. Governing law
+   This licence is governed by the laws of New Zealand, and the courts of New
+   Zealand have jurisdiction.
+
+For permissions and commercial licensing, contact SarkCore Systems.
+

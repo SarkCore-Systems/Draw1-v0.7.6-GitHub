@@ -1,0 +1,7 @@
+canvas=2048x2048 initial_tiles=1 final_tiles=3 tile_cell_bytes=1179648 p50_ms=2.329 p95_ms=6.272 p99_ms=6.590
+canvas=2048x2048 initial_tiles=8 final_tiles=17 tile_cell_bytes=1179648 p50_ms=19.391 p95_ms=43.500 p99_ms=45.142
+canvas=2048x2048 initial_tiles=32 final_tiles=44 tile_cell_bytes=1179648 p50_ms=78.465 p95_ms=147.846 p99_ms=151.882
+canvas=4096x4096 initial_tiles=8 final_tiles=17 tile_cell_bytes=1179648 p50_ms=18.610 p95_ms=42.440 p99_ms=45.659
+profiled_canvas=2048x2048 initial_tiles=1 p50_ms=2.360 p95_ms=6.506 p99_ms=6.807
+profiled_canvas=2048x2048 initial_tiles=8 p50_ms=20.598 p95_ms=45.818 p99_ms=47.184
+profiled_canvas=2048x2048 initial_tiles=32 p50_ms=82.922 p95_ms=157.112 p99_ms=175.468

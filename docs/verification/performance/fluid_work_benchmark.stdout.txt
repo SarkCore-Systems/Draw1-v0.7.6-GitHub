@@ -1,0 +1,5 @@
+canvas=1024x128 initial_tiles=1 steps_per_job=3 samples=20 p50_ms=11.153 p95_ms=35.368 max_ms=39.586
+canvas=1024x128 initial_tiles=8 steps_per_job=3 samples=20 p50_ms=98.107 p95_ms=292.754 max_ms=322.162
+stages_8_tiles_p95_ms decode=99.976 restore=5.445 step=57.553 snapshot=4.978 render=13.765 encode=109.961
+memory_canvas=1024x128 initial_tiles=1 steps_per_job=3 samples=20 p50_ms=3.929 p95_ms=9.942 max_ms=12.495
+memory_canvas=1024x128 initial_tiles=8 steps_per_job=3 samples=20 p50_ms=35.883 p95_ms=81.752 max_ms=94.238

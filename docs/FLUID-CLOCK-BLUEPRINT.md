@@ -1,0 +1,5 @@
+# Fluid simulation clock prototype
+
+12/11/2026. Purpose: convert measured active time to exact 1/120-second solver ticks, keeping unfinished ticks in a bounded backlog. Integer nanoseconds multiplied by 120 avoid cumulative fractional tick rounding. A caller may inspect at most 120 ticks per batch and must commit them only after the corresponding simulation succeeds. Pause and suspension explicitly ignore elapsed time; invalid input and overflow reject the whole update without changing pending time. A bounded backlog exposes overload instead of silently dropping simulation time.
+
+This standalone prototype does not schedule threads, persist native artwork, decide how to handle app suspension, or provide user-facing pause controls. Those remain integration work. Verify partition equivalence, exact tick counts, freeze/resume, invalid input, backlog cap, failed-commit atomicity and tick batches. Confirm the eventual worker accounts for clock state and backlog in save, undo and generation barriers.

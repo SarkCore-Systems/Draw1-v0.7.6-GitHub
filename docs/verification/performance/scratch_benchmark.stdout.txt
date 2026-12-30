@@ -1,0 +1,4 @@
+root=C:/Users/bob/AppData/Local/Temp/scratch_benchmark-KuSflI samples=15 action=atomic write+SHA-256 verify+read+remove
+payload_mib=1 write_p50_ms=13.3333 write_p95_ms=66.0631 write_p50_mib_s=75.0002 read_verify_p50_ms=13.9271 read_verify_p95_ms=45.6897 read_verify_p50_mib_s=71.8025
+payload_mib=16 write_p50_ms=129.097 write_p95_ms=637.252 write_p50_mib_s=123.938 read_verify_p50_ms=123.26 read_verify_p95_ms=483.349 read_verify_p50_mib_s=129.807
+payload_mib=64 write_p50_ms=550.463 write_p95_ms=687.582 write_p50_mib_s=116.266 read_verify_p50_ms=466.824 read_verify_p95_ms=486.489 read_verify_p50_mib_s=137.097

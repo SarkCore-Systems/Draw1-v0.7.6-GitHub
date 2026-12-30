@@ -1,0 +1,72 @@
+# Builds Draw1 on GitHub's Windows and macOS machines with the Qt 6.12 minimum.
+# macOS artifacts are unsigned preview builds until signing and notarisation are configured.
+name: build
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: jurplel/install-qt-action@v4
+        with:
+          version: '6.12.0'
+          arch: win64_msvc2022_64
+          cache: true
+      - name: Configure
+        shell: powershell
+        run: cmake -S . -B build/ci-windows -A x64 "-DCMAKE_PREFIX_PATH=$env:QT_ROOT_DIR" -DDRAW1_DEMO=OFF -DDRAW1_BUILD_TESTS=ON
+      - name: Build
+        run: cmake --build build/ci-windows --config Release --parallel
+      - name: Test
+        run: ctest --test-dir build/ci-windows -C Release --output-on-failure
+      - name: Install NSIS
+        run: choco install nsis -y --no-progress
+      - name: Build Windows portable package and installer
+        shell: powershell
+        run: |
+          $env:DRAW1_QT_DIR = $env:QT_ROOT_DIR
+          $env:DRAW1_NO_PAUSE = '1'
+          & .\build-windows.bat
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          & .\build-installer.bat
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Verify Windows package and installer in the disposable runner
+        shell: pwsh
+        run: |
+          $version = (Get-Content VERSION -Raw).Trim()
+          ./scripts/Smoke-WindowsRelease.ps1 `
+            -PackageDirectory "${{ github.workspace }}/dist/Draw1-v$version-windows-x64" `
+            -InstallerPath "${{ github.workspace }}/dist/Draw1-v$version-windows-x64-setup.exe" `
+            -LegacyInstallerPath "${{ github.workspace }}/tests/fixtures/Draw1-v0.6.0-windows-x64-setup.exe"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Draw1-windows-portable
+          path: dist/Draw1-v*-windows-x64
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Draw1-windows-setup
+          path: dist/Draw1-v*-windows-x64-setup.exe
+
+  macos:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: jurplel/install-qt-action@v4
+        with:
+          version: '6.12.0'
+          arch: clang_64
+          cache: true
+      - name: Build, test and package
+        run: bash ./scripts/build-macos.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Draw1-macos-dmg
+          path: dist/*.dmg
+
