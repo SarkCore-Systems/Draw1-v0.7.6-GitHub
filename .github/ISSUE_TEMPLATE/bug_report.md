@@ -1,7 +1,10 @@
 ---
 name: Bug report
 about: Something in Draw1 does not work as it should
-labels: bug
+title: ''
+labels: bug, enhancement
+assignees: ''
+
 ---
 
 ## What happened

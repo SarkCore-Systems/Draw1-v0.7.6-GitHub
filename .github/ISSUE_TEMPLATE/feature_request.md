@@ -1,7 +1,10 @@
 ---
 name: Feature request
 about: Suggest something Draw1 should do
+title: ''
 labels: enhancement
+assignees: ''
+
 ---
 
 ## What would you like to be able to do?
